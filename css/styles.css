@@ -498,7 +498,12 @@ textarea:focus-visible {
   display: grid;
   gap: 16px;
 }
-.price-grid { grid-template-columns: repeat(3, 1fr); }
+.price-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 920px;
+  margin-inline: auto;
+  gap: 20px;
+}
 .card {
   border: 1px solid var(--line);
   border-radius: 24px;
@@ -509,6 +514,7 @@ textarea:focus-visible {
   display: flex;
   flex-direction: column;
   background: var(--stone);
+  padding: 32px;
 }
 .price-card.featured {
   background: var(--ink);
