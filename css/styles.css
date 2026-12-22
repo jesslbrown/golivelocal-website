@@ -560,7 +560,7 @@ textarea:focus-visible {
   border-radius: 50%;
   background: var(--emerald);
 }
-.price-note { margin-top: 20px; color: var(--muted); }
+.price-note { margin-top: 20px; color: var(--muted); text-align: center; }
 
 .trade-grid { grid-template-columns: repeat(4, 1fr); }
 .market-grid { grid-template-columns: repeat(3, 1fr); margin-top: 16px; }
