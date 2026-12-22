@@ -10,7 +10,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/demo.css">
 </head>
 <body class="theme-painting">
@@ -18,38 +18,57 @@
     <span>Live Example Preview — Painting</span>
     <a href="/#showcase">Back to GoLive Local</a>
   </div>
-  <div class="wrap">
-    <header class="demo-nav">
-      <div class="demo-brand">Fieldstone Painting Co.</div>
-      <nav>
-        <a href="#services">Services</a>
-        <a href="#area">Service area</a>
-        <a href="#quote">Request an estimate</a>
-      </nav>
-    </header>
-
-    <section class="hero">
-      <div>
+  <div class="hero-shell">
+    <section class="hero-frame">
+      <picture>
+        <source srcset="/assets/photos/painting-room.webp" type="image/webp">
+        <img src="/assets/photos/painting-room.jpg" alt="Calm painted bedroom with sage walls">
+      </picture>
+      <div class="hero-scrim"></div>
+      <header class="demo-nav">
+        <div class="demo-brand">Fieldstone Painting Co.</div>
+        <nav>
+          <a href="#services">Services</a>
+          <a href="#area">Service area</a>
+          <a href="#quote">Request an estimate</a>
+        </nav>
+      </header>
+      <div class="hero-copy">
         <p class="kicker">Hamilton / Burlington · Example preview</p>
-        <h1>Interior and exterior painting, quoted cleanly.</h1>
+        <h1>Interior and exterior painting, <span class="serif">quoted cleanly.</span></h1>
         <p>A sample painting site with service types, neighbourhood coverage, and an estimate form. No stock testimonials.</p>
         <div class="hero-actions">
-          <a class="btn btn-accent" href="#quote">Request an estimate</a>
+          <a class="btn btn-light" href="#quote">Request an estimate</a>
           <a class="btn btn-line" href="#services">See services</a>
         </div>
       </div>
-      <div class="hero-visual">
-        <span>Interior · Exterior · Trim</span>
-        <strong>Prep, paint, and a tidy finish.</strong>
-      </div>
     </section>
+  </div>
 
+  <div class="wrap">
     <section class="section" id="services">
       <h2>Services</h2>
       <div class="grid-3">
         <article class="panel card"><h3>Interior painting</h3><p class="muted">Walls, ceilings, trim, and occupied-home scheduling.</p></article>
         <article class="panel card"><h3>Exterior painting</h3><p class="muted">Siding, doors, and weather-ready coatings.</p></article>
         <article class="panel card"><h3>Cabinets &amp; detail</h3><p class="muted">Smaller finish work quoted separately from full rooms.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="gallery">
+        <div class="photo-card">
+          <picture>
+            <source srcset="/assets/photos/painting-craft.webp" type="image/webp">
+            <img src="/assets/photos/painting-craft.jpg" alt="Paint roller applying a fresh blue coat">
+          </picture>
+        </div>
+        <div class="photo-card">
+          <picture>
+            <source srcset="/assets/photos/home-suburban.webp" type="image/webp">
+            <img src="/assets/photos/home-suburban.jpg" alt="Modern suburban home exterior">
+          </picture>
+        </div>
       </div>
     </section>
 
@@ -87,14 +106,13 @@
         </select>
         <label for="details">Details</label>
         <textarea id="details" name="details" placeholder="City, rooms or exterior surfaces, and timing."></textarea>
-        <button class="btn btn-accent" type="submit">Send example request</button>
+        <button class="btn btn-dark" type="submit">Send example request</button>
         <p class="form-note" id="demo-status"></p>
       </form>
     </section>
-
     <footer class="demo-footer">Example preview for GoLive Local. Fieldstone Painting Co. is a fictional sample business.</footer>
   </div>
-  <div class="sticky-cta"><a class="btn btn-accent" href="#quote">Request an estimate</a></div>
+  <div class="sticky-cta"><a class="btn btn-dark" href="#quote">Request an estimate</a></div>
   <script src="/js/demo.js"></script>
   <script>
     if (new URLSearchParams(location.search).get("embed") === "1") {

@@ -2,7 +2,7 @@
   const CONTACT_ENDPOINT = "https://golivelocal-contact.jesslb087.workers.dev";
   const FALLBACK_EMAIL = "hello@golivelocal.ca";
 
-  const header = document.querySelector(".site-header");
+  const header = document.querySelector(".hero-nav, .site-header");
   const toggle = document.querySelector(".nav-toggle");
   if (toggle && header) {
     toggle.addEventListener("click", () => {
@@ -19,13 +19,20 @@
 
   const tabs = document.querySelectorAll("[data-tab]");
   const panels = document.querySelectorAll("[data-panel]");
+  const activateTab = (id) => {
+    tabs.forEach((item) => item.setAttribute("aria-selected", String(item.getAttribute("data-tab") === id)));
+    panels.forEach((panel) => {
+      panel.classList.toggle("is-active", panel.getAttribute("data-panel") === id);
+    });
+  };
   tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const id = tab.getAttribute("data-tab");
-      tabs.forEach((item) => item.setAttribute("aria-selected", String(item === tab)));
-      panels.forEach((panel) => {
-        panel.classList.toggle("is-active", panel.getAttribute("data-panel") === id);
-      });
+    tab.addEventListener("click", () => activateTab(tab.getAttribute("data-tab")));
+  });
+  document.querySelectorAll("[data-inspect]").forEach((card) => {
+    card.addEventListener("click", (event) => {
+      if (event.target.closest("a")) return;
+      activateTab(card.getAttribute("data-inspect"));
+      document.querySelector("#inspect")?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
   });
 
@@ -57,10 +64,32 @@
   applyPlan(params.get("plan"));
 
   document.querySelectorAll("[data-plan]").forEach((link) => {
-    link.addEventListener("click", () => {
-      applyPlan(link.getAttribute("data-plan"));
-    });
+    link.addEventListener("click", () => applyPlan(link.getAttribute("data-plan")));
   });
+
+  const fillPreviewForm = ({ trade, city, business }) => {
+    const tradeField = document.querySelector("#trade");
+    const cityField = document.querySelector("#city");
+    const businessField = document.querySelector("#business");
+    if (trade && tradeField) tradeField.value = trade;
+    if (city && cityField) cityField.value = city;
+    if (business && businessField) businessField.value = business;
+  };
+
+  const heroForm = document.querySelector("#hero-start");
+  if (heroForm) {
+    heroForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const data = new FormData(heroForm);
+      fillPreviewForm({
+        trade: String(data.get("trade") || "").trim(),
+        city: String(data.get("city") || "").trim(),
+        business: String(data.get("business") || "").trim(),
+      });
+      document.querySelector("#preview")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      document.querySelector("#email")?.focus();
+    });
+  }
 
   const form = document.querySelector("#preview-form");
   if (!form) return;

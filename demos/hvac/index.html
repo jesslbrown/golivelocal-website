@@ -10,7 +10,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/demo.css">
 </head>
 <body class="theme-hvac">
@@ -18,38 +18,57 @@
     <span>Live Example Preview — HVAC</span>
     <a href="/#showcase">Back to GoLive Local</a>
   </div>
-  <div class="wrap">
-    <header class="demo-nav">
-      <div class="demo-brand">Northline Heating &amp; Air</div>
-      <nav>
-        <a href="#services">Services</a>
-        <a href="#area">Service area</a>
-        <a href="#quote">Request a quote</a>
-      </nav>
-    </header>
-
-    <section class="hero">
-      <div>
+  <div class="hero-shell">
+    <section class="hero-frame">
+      <picture>
+        <source srcset="/assets/photos/interior-open.webp" type="image/webp">
+        <img src="/assets/photos/interior-open.jpg" alt="Bright modern living room with open kitchen">
+      </picture>
+      <div class="hero-scrim"></div>
+      <header class="demo-nav">
+        <div class="demo-brand">Northline Heating &amp; Air</div>
+        <nav>
+          <a href="#services">Services</a>
+          <a href="#area">Service area</a>
+          <a href="#quote">Request a quote</a>
+        </nav>
+      </header>
+      <div class="hero-copy">
         <p class="kicker">Barrie / Simcoe County · Example preview</p>
-        <h1>Heating and cooling, explained without the clutter.</h1>
+        <h1>Heating and cooling, explained <span class="serif">without the clutter.</span></h1>
         <p>A sample HVAC site with seasonal services, a clear service area, and a short estimate request. No fabricated ratings.</p>
         <div class="hero-actions">
-          <a class="btn btn-accent" href="#quote">Request an estimate</a>
+          <a class="btn btn-light" href="#quote">Request an estimate</a>
           <a class="btn btn-line" href="#services">View services</a>
         </div>
       </div>
-      <div class="hero-visual">
-        <span>Furnace · Heat pump · Air conditioning</span>
-        <strong>Service, repair, and seasonal maintenance.</strong>
-      </div>
     </section>
+  </div>
 
+  <div class="wrap">
     <section class="section" id="services">
       <h2>Services</h2>
       <div class="grid-3">
         <article class="panel card"><h3>Heating</h3><p class="muted">Furnace repair, replacement planning, and no-heat visits.</p></article>
         <article class="panel card"><h3>Cooling</h3><p class="muted">Air conditioning service and heat pump support.</p></article>
         <article class="panel card"><h3>Maintenance</h3><p class="muted">Seasonal tune-ups and filter or airflow checks.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="gallery">
+        <div class="photo-card">
+          <picture>
+            <source srcset="/assets/photos/interior-living.webp" type="image/webp">
+            <img src="/assets/photos/interior-living.jpg" alt="Sunlit living room with large windows">
+          </picture>
+        </div>
+        <div class="photo-card">
+          <picture>
+            <source srcset="/assets/photos/interior-warm.webp" type="image/webp">
+            <img src="/assets/photos/interior-warm.jpg" alt="Warm contemporary living room">
+          </picture>
+        </div>
       </div>
     </section>
 
@@ -87,14 +106,13 @@
         </select>
         <label for="details">Details</label>
         <textarea id="details" name="details" placeholder="City, equipment type, and what the system is doing."></textarea>
-        <button class="btn btn-accent" type="submit">Send example request</button>
+        <button class="btn btn-dark" type="submit">Send example request</button>
         <p class="form-note" id="demo-status"></p>
       </form>
     </section>
-
     <footer class="demo-footer">Example preview for GoLive Local. Northline Heating &amp; Air is a fictional sample business.</footer>
   </div>
-  <div class="sticky-cta"><a class="btn btn-accent" href="#quote">Request an estimate</a></div>
+  <div class="sticky-cta"><a class="btn btn-dark" href="#quote">Request an estimate</a></div>
   <script src="/js/demo.js"></script>
   <script>
     if (new URLSearchParams(location.search).get("embed") === "1") {

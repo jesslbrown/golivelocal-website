@@ -10,7 +10,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/demo.css">
 </head>
 <body>
@@ -18,38 +18,57 @@
     <span>Live Example Preview — Plumbing</span>
     <a href="/#showcase">Back to GoLive Local</a>
   </div>
-  <div class="wrap">
-    <header class="demo-nav">
-      <div class="demo-brand">Harbour &amp; Pine Plumbing</div>
-      <nav>
-        <a href="#services">Services</a>
-        <a href="#area">Service area</a>
-        <a href="#quote">Request a quote</a>
-      </nav>
-    </header>
-
-    <section class="hero">
-      <div>
+  <div class="hero-shell">
+    <section class="hero-frame">
+      <picture>
+        <source srcset="/assets/photos/plumbing-bath.webp" type="image/webp">
+        <img src="/assets/photos/plumbing-bath.jpg" alt="Finished bathroom with stone vanity and glass shower">
+      </picture>
+      <div class="hero-scrim"></div>
+      <header class="demo-nav">
+        <div class="demo-brand">Harbour &amp; Pine Plumbing</div>
+        <nav>
+          <a href="#services">Services</a>
+          <a href="#area">Service area</a>
+          <a href="#quote">Request a quote</a>
+        </nav>
+      </header>
+      <div class="hero-copy">
         <p class="kicker">Kitchener-Waterloo · Example preview</p>
-        <h1>Plumbing help that starts with a clear quote.</h1>
+        <h1>Plumbing help that starts with a <span class="serif">clear quote.</span></h1>
         <p>A sample local plumbing site: services up front, neighbourhood coverage, and a short request form. No invented reviews.</p>
         <div class="hero-actions">
-          <a class="btn btn-accent" href="#quote">Request a quote</a>
+          <a class="btn btn-light" href="#quote">Request a quote</a>
           <a class="btn btn-line" href="#services">See services</a>
         </div>
       </div>
-      <div class="hero-visual">
-        <span>Residential &amp; small commercial</span>
-        <strong>Leaks, drains, fixtures, and water heaters.</strong>
-      </div>
     </section>
+  </div>
 
+  <div class="wrap">
     <section class="section" id="services">
       <h2>Services</h2>
       <div class="grid-3">
         <article class="panel card"><h3>Leak repair</h3><p class="muted">Visible leaks, running fixtures, and supply-line issues.</p></article>
         <article class="panel card"><h3>Drain clearing</h3><p class="muted">Kitchen, laundry, and main-line backups.</p></article>
         <article class="panel card"><h3>Fixtures &amp; installs</h3><p class="muted">Faucets, toilets, and water heater replacements.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="gallery">
+        <div class="photo-card">
+          <picture>
+            <source srcset="/assets/photos/plumbing-kitchen.webp" type="image/webp">
+            <img src="/assets/photos/plumbing-kitchen.jpg" alt="Bright kitchen with a deep sink and stone counters">
+          </picture>
+        </div>
+        <div class="photo-card">
+          <picture>
+            <source srcset="/assets/photos/plumbing-classic.webp" type="image/webp">
+            <img src="/assets/photos/plumbing-classic.jpg" alt="Classic bathroom with pedestal sink">
+          </picture>
+        </div>
       </div>
     </section>
 
@@ -87,14 +106,13 @@
         </select>
         <label for="details">Details</label>
         <textarea id="details" name="details" placeholder="Neighbourhood, timing, and a short description."></textarea>
-        <button class="btn btn-accent" type="submit">Send example request</button>
+        <button class="btn btn-dark" type="submit">Send example request</button>
         <p class="form-note" id="demo-status"></p>
       </form>
     </section>
-
     <footer class="demo-footer">Example preview for GoLive Local. Harbour &amp; Pine Plumbing is a fictional sample business.</footer>
   </div>
-  <div class="sticky-cta"><a class="btn btn-accent" href="#quote">Request a quote</a></div>
+  <div class="sticky-cta"><a class="btn btn-dark" href="#quote">Request a quote</a></div>
   <script src="/js/demo.js"></script>
   <script>
     if (new URLSearchParams(location.search).get("embed") === "1") {
