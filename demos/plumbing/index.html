@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Example Preview — Plumbing | Harbour &amp; Pine Plumbing</title>
+  <meta name="description" content="Live example preview of a plumbing website for a Kitchener-Waterloo service business. Not a client site.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://golivelocal.ca/demos/plumbing/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/demo.css">
+</head>
+<body>
+  <div class="example-bar">
+    <span>Live Example Preview — Plumbing</span>
+    <a href="/#showcase">Back to GoLive Local</a>
+  </div>
+  <div class="wrap">
+    <header class="demo-nav">
+      <div class="demo-brand">Harbour &amp; Pine Plumbing</div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#area">Service area</a>
+        <a href="#quote">Request a quote</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="kicker">Kitchener-Waterloo · Example preview</p>
+        <h1>Plumbing help that starts with a clear quote.</h1>
+        <p>A sample local plumbing site: services up front, neighbourhood coverage, and a short request form. No invented reviews.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#quote">Request a quote</a>
+          <a class="btn btn-line" href="#services">See services</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span>Residential &amp; small commercial</span>
+        <strong>Leaks, drains, fixtures, and water heaters.</strong>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Services</h2>
+      <div class="grid-3">
+        <article class="panel card"><h3>Leak repair</h3><p class="muted">Visible leaks, running fixtures, and supply-line issues.</p></article>
+        <article class="panel card"><h3>Drain clearing</h3><p class="muted">Kitchen, laundry, and main-line backups.</p></article>
+        <article class="panel card"><h3>Fixtures &amp; installs</h3><p class="muted">Faucets, toilets, and water heater replacements.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="area">
+      <h2>Service area</h2>
+      <div class="grid-2">
+        <article class="panel"><h3>Primary</h3><p class="muted">Kitchener, Waterloo, Cambridge, and nearby townships.</p></article>
+        <article class="panel"><h3>Also considered</h3><p class="muted">Guelph and surrounding communities, depending on the job.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How a visit is handled</h2>
+      <div class="trust-row">
+        <article><h3>1. Describe the issue</h3><p class="muted">Share the problem, address area, and timing.</p></article>
+        <article><h3>2. Receive a quote path</h3><p class="muted">The business follows up with next steps before work begins.</p></article>
+        <article><h3>3. Work is confirmed</h3><p class="muted">Scope and arrival window are agreed in writing or by email.</p></article>
+      </div>
+    </section>
+
+    <section class="section quote" id="quote">
+      <div>
+        <h2>Request a quote</h2>
+        <p class="muted">This form is part of the example preview. It does not send a real plumbing request.</p>
+      </div>
+      <form class="panel" id="demo-quote">
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+        <label for="issue">What do you need help with?</label>
+        <select id="issue" name="issue">
+          <option>Leak repair</option>
+          <option>Drain clearing</option>
+          <option>Fixture or install</option>
+          <option>Something else</option>
+        </select>
+        <label for="details">Details</label>
+        <textarea id="details" name="details" placeholder="Neighbourhood, timing, and a short description."></textarea>
+        <button class="btn btn-accent" type="submit">Send example request</button>
+        <p class="form-note" id="demo-status"></p>
+      </form>
+    </section>
+
+    <footer class="demo-footer">Example preview for GoLive Local. Harbour &amp; Pine Plumbing is a fictional sample business.</footer>
+  </div>
+  <div class="sticky-cta"><a class="btn btn-accent" href="#quote">Request a quote</a></div>
+  <script src="/js/demo.js"></script>
+  <script>
+    if (new URLSearchParams(location.search).get("embed") === "1") {
+      document.querySelector(".example-bar").style.display = "none";
+    }
+  </script>
+</body>
+</html>

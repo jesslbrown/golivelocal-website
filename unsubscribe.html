@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unsubscribe | GoLive Local</title>
+  <meta name="description" content="Confirm that you no longer want outreach emails from GoLive Local.">
+  <link rel="canonical" href="https://golivelocal.ca/unsubscribe">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:url" content="https://golivelocal.ca/unsubscribe">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="/"><img src="/favicon.svg" alt=""> GoLive Local</a>
+    </div>
+  </header>
+  <main class="container">
+    <div class="confirm-card">
+      <p class="eyebrow">Email preferences</p>
+      <h1>You are unsubscribed.</h1>
+      <p class="lede" id="unsub-copy">You will no longer receive GoLive Local outreach emails. If a message still arrives, reply to it or write to hello@golivelocal.ca and we will remove the address.</p>
+      <p style="margin-top:22px"><a class="btn btn-ink" href="/">Back to GoLive Local</a></p>
+    </div>
+  </main>
+  <script>
+    const email = new URLSearchParams(location.search).get("email");
+    if (email) {
+      document.getElementById("unsub-copy").textContent =
+        email + " will no longer receive GoLive Local outreach emails. If a message still arrives, write to hello@golivelocal.ca and we will remove the address.";
+    }
+  </script>
+</body>
+</html>
