@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Example Preview — HVAC | Northline Heating &amp; Air</title>
+  <meta name="description" content="Live example preview of an HVAC website for a Barrie and Simcoe County service business. Not a client site.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://golivelocal.ca/demos/hvac/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/demo.css">
+</head>
+<body class="theme-hvac">
+  <div class="example-bar">
+    <span>Live Example Preview — HVAC</span>
+    <a href="/#showcase">Back to GoLive Local</a>
+  </div>
+  <div class="hero-shell">
+    <section class="hero-frame">
+      <picture>
+        <source srcset="/assets/photos/interior-open.webp" type="image/webp">
+        <img src="/assets/photos/interior-open.jpg" alt="Bright modern living room with open kitchen">
+      </picture>
+      <div class="hero-scrim"></div>
+      <header class="demo-nav">
+        <div class="demo-brand">Northline Heating &amp; Air</div>
+        <nav>
+          <a href="#services">Services</a>
+          <a href="#area">Service area</a>
+          <a href="#quote">Request a quote</a>
+        </nav>
+      </header>
+      <div class="hero-copy">
+        <p class="kicker">Barrie / Simcoe County · Example preview</p>
+        <h1>Heating and cooling, explained <span class="serif">without the clutter.</span></h1>
+        <p>A sample HVAC site with seasonal services, a clear service area, and a short estimate request. No fabricated ratings.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#quote">Request an estimate</a>
+          <a class="btn btn-line" href="#services">View services</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section class="section" id="services">
+      <h2>Services</h2>
+      <div class="grid-3">
+        <article class="panel card"><h3>Heating</h3><p class="muted">Furnace repair, replacement planning, and no-heat visits.</p></article>
+        <article class="panel card"><h3>Cooling</h3><p class="muted">Air conditioning service and heat pump support.</p></article>
+        <article class="panel card"><h3>Maintenance</h3><p class="muted">Seasonal tune-ups and filter or airflow checks.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="gallery">
+        <div class="photo-card">
+          <picture>
+            <source srcset="/assets/photos/interior-living.webp" type="image/webp">
+            <img src="/assets/photos/interior-living.jpg" alt="Sunlit living room with large windows">
+          </picture>
+        </div>
+        <div class="photo-card">
+          <picture>
+            <source srcset="/assets/photos/interior-warm.webp" type="image/webp">
+            <img src="/assets/photos/interior-warm.jpg" alt="Warm contemporary living room">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="area">
+      <h2>Service area</h2>
+      <div class="grid-2">
+        <article class="panel"><h3>Primary</h3><p class="muted">Barrie, Innisfil, Orillia, and Simcoe County communities.</p></article>
+        <article class="panel"><h3>Visit notes</h3><p class="muted">Share the equipment type and whether the home currently has heat or cooling.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What a homeowner can expect</h2>
+      <div class="trust-row">
+        <article><h3>Clear intake</h3><p class="muted">The form asks for the system, the issue, and the city.</p></article>
+        <article><h3>No invented proof</h3><p class="muted">This sample uses process cues instead of fake reviews.</p></article>
+        <article><h3>Quote before work</h3><p class="muted">Repair or replacement options are confirmed before the job proceeds.</p></article>
+      </div>
+    </section>
+
+    <section class="section quote" id="quote">
+      <div>
+        <h2>Request an estimate</h2>
+        <p class="muted">Example form only. Submitting it does not contact a real HVAC company.</p>
+      </div>
+      <form class="panel" id="demo-quote">
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+        <label for="issue">Service needed</label>
+        <select id="issue" name="issue">
+          <option>Heating repair</option>
+          <option>Cooling repair</option>
+          <option>Maintenance visit</option>
+          <option>Replacement estimate</option>
+        </select>
+        <label for="details">Details</label>
+        <textarea id="details" name="details" placeholder="City, equipment type, and what the system is doing."></textarea>
+        <button class="btn btn-dark" type="submit">Send example request</button>
+        <p class="form-note" id="demo-status"></p>
+      </form>
+    </section>
+    <footer class="demo-footer">Example preview for GoLive Local. Northline Heating &amp; Air is a fictional sample business.</footer>
+  </div>
+  <div class="sticky-cta"><a class="btn btn-dark" href="#quote">Request an estimate</a></div>
+  <script src="/js/demo.js"></script>
+  <script>
+    if (new URLSearchParams(location.search).get("embed") === "1") {
+      document.querySelector(".example-bar").style.display = "none";
+    }
+  </script>
+</body>
+</html>
